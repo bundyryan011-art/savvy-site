@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bundyryan011-art.github.io/savvy-site/sitemap.xml
